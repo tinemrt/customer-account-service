@@ -12,8 +12,8 @@ public class AccountServiceApplication {
 	public static void main(String[] args) {
 		SpringApplication application = new SpringApplication(AccountServiceApplication.class);
 
-		application.setDefaultProperties(Collections.singletonMap("spring.config.additional-location",
-				"file:./resources/config/config.properties"));
+		application.setDefaultProperties(
+				Collections.singletonMap("spring.config.additional-location", "classpath:/config/config.properties"));
 
 		application.run(args);
 	}

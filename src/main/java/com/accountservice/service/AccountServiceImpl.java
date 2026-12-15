@@ -22,7 +22,6 @@ import com.accountservice.enums.AccountType;
 import com.accountservice.enums.TransactionMessage;
 import com.accountservice.repository.AccountRepositoryIfc;
 import com.accountservice.repository.CustomerRepositoryIfc;
-import com.accountservice.service.AccountServiceIfc;
 
 @Service
 public class AccountServiceImpl implements AccountServiceIfc {
